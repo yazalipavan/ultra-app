@@ -1,0 +1,15 @@
+{
+  "name": "@ultra-app/api",
+  "version": "0.1.0",
+  "main": "index.ts",
+  "private": true,
+  "peerDependencies": {
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "typescript": "5.9.2",
+    "@types/react": "19.0.0",
+    "@types/react-dom": "19.0.0"
+  }
+}
